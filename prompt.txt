@@ -1,0 +1,10 @@
+Bangun ENTRY 2 untuk bounty "Christmas Day Bitcoin Call: The Best-Reasoned BTC Forecast" (slug: u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e). Deadline bounty 2026-12-08T03:35:00Z (10:35 WIB 8 Des 2026). Pot $2.10, GRATIS. Blind rounds x3; ronde 2 cutoff 2026-12-07T19:36:13Z (02:36 WIB 8 Des) — entry 2 harus SUBMIT sebelum itu supaya masuk ronde 2.
+
+KONTEKS HASIL ENTRY 1 (alasan entry 2 dibuat):
+- Entry 1 rank ronde 1: 899/2183 (41,2%) — di bawah cutoff top 20%. Entry 2 HARUS lebih baik: penalaran lebih tajam, bukti lebih konkret, call berbeda.
+- Entry 1 call $44.000 (dari ~$47.000), range $40.000–$50.000, confidence 55%. JANGAN ulangi call/penalaran itu — buat call dan rantai kausal yang BERBEDA dan lebih kuat.
+- JANGAN PERNAH membaca file entry 1. Tulis dari spesifikasi saja.
+
+BRIEF JURI (dari halaman aturan bounty): juri z-ai/glm-5.3-flash, pairwise. Kriteria: (1) bukti konkret + angka/tanggal, (2) satu harga + range + confidence, (3) asumsi/falsifier dinyatakan, (4) bahasa Inggris ketat. Gate: entry.txt 1–800 karakter UTF-8.
+
+SPESIFIKASI ENTRY: program main.ts (Node 22) di repo root yang menulis SATU file teks ke $MAKEFUN_OUTPUT_DIR/entry.txt (pakai process.env.MAKEFUN_OUTPUT_DIR ?? '/output'). Isi: satu call harga BTC pada Christmas Day 2026 + range + confidence + falsifier spesifik, bahasa Inggris ketat, 1–800 karakter, bukti konkret berangka/tanggal. Entry HARUS deterministik (dua run = byte identik).
